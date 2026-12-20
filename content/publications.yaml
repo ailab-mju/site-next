@@ -32,6 +32,17 @@
 #   저널 홈페이지. 컨퍼런스 논문은 교신저자 지정이 없는 경우가 많다.
 
 - title: >-
+    Context-aware spatial gene expression prediction from histology with
+    multimodal self-supervised learning
+  authors: [Jaeyun Park, Dongsin Kim, Minsik Oh]   # SPAM
+  corresponding: [Minsik Oh]
+  topics: [spatial]
+  venue: Briefings in Bioinformatics
+  date: 2026-12-04          # accept 날짜. 실리면 게재일로 바꾸고 accepted 줄을 지운다
+  accepted: true
+  doi:                      # 배정된 DOI 는 10.1093/bib/bbag713. 실려서 링크가 열리면 채운다
+
+- title: >-
     scRNA-seq 데이터 축소 기법을 이용한 환자 표현형 예측의 연산 경량화 분석
   authors: [Yoobin Shin, Janghyun Noh, Minsik Oh]
   corresponding: [Minsik Oh]   # 논문 첫 페이지 "(Corresponding author임)"
